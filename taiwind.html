@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduce Tailwind CSS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .container{
+            border: 2px solid olivedrab;
+
+        }
+        .Box {
+            border: 2px round rgb(255, 0, 191);
+            width: 100px;
+            height: 100px;
+
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section>
+            <h1 class="text-5xl">Introduce Tailwind CSS</h1>
+            <h3>A utility-first CSS framework for creating custom designs</h3>
+            <p class="font-bold">Tailwind CSS is a utility-first CSS framework that provides low-level utility classes to build custom designs without leaving your HTML. It allows for rapid prototyping and encourages a more functional approach to styling.</p>
+        </section>
+        <section>
+            <h1 class="text-5xl">Getting Started with Tailwind CSS</h1>
+            <h3 class="text-3xl">Installation and Setup</h3>
+            <p class="font-bold text-blue-500 text-alien ">To start using Tailwind CSS, you can include it via CDN or install it using npm. For quick prototyping, the CDN method is recommended.</p>
+        
+        </section>
+        <hr>
+        <section class="border-4 border-amber-600">
+            <h2 class="text-4xl font-bold bg-red-600">My responsiveness tailwind</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab veritatis iure exercitationem nulla, quia delectus! Minus magnam optio quia fugiat? Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, exercitationem aspernatur at nostrum eius facere quis culpa adipisci dicta omnis ratione, maxime minima itaque incidunt similique ipsum eligendi harum aut.</p>
+        </section>
+        <hr>
+        <section class=" w-3/4 h-64 border-4 border-amber-600 sm:bg-red-600 md:bg-blue-500 lg:bg-green-500">
+            <h2>My responsiveness</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab veritatis iure exercitationem nulla, quia delectus! Minus magnam optio quia fugiat? Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, exercitationem aspernatur at nostrum eius facere quis culpa adipisci dicta omnis ratione, maxime minima itaque incidunt similique ipsum eligendi harum aut.</p>
+        </section>
+        <hr>
+        <section>
+            <h3>My Flex responsiveness</h3>
+            <div class="h-full border-4 border-pink-400 m-5 md:flex md:justify-between Items-center">
+                    <div class=" m-5 w-32 h-32 border-blue-400 border-4 rounded-lg text-2xl">Item 1</div>
+                    <div class=" m-5 w-32 h-32 border-4 border-blue-400 rounded-lg text-2xl">Item 2</div>
+                    <div class=" m-5 w-32 h-32 border-4 border-blue-400 rounded-lg text-2xl">Item 3</div>
+                    <div class=" m-5 w-32 h-32 border-4 border-blue-400 rounded-lg text-2xl">Item 4</div>
+            </div>
+        </section>
+        <hr>
+
+        <section>
+            <h3 class="text-3xl">My Grid responsiveness</h3>
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="bg-indigo-500 h-32">Box 1</div>
+                <div class="bg-indigo-500 h-32">Box 2</div>
+                <div class="bg-indigo-500 h-32">Box 3</div>
+                <div class="bg-indigo-500 h-32">Box 4</div>
+                <div class="md:col-span-2 bg-indigo-500 h-32">Box 5</div>
+                <div class="bg-indigo-500 h-32">Box 6</div>
+                <div class="sm:col-2 row-span-3 bg-indigo-500 h-32">Box 7</div>
+                <div class="bg-indigo-500 h-32">Box 8</div>
+                <div class="bg-indigo-500 h-32">Box 9</div>
+                <div class="bg-indigo-500 h-32">Box10</div>
+                <div class="bg-indigo-500 h-32">Box11</div>
+                <div class="bg-indigo-500 h-32">Box12</div>
+                <div class="bg-indigo-500 h-32">Box13</div>
+                <div class="bg-indigo-500 h-32">Box14</div>
+                <div class="bg-indigo-500 h-32">Box15</div>
+                <div class="bg-indigo-500 h-32">Box16</div>
+                <div class="bg-indigo-500 h-32">Box17</div>
+                <div class="bg-indigo-500 h-32">Box18</div>
+                <div class="bg-indigo-500 h-32">Box19</div>
+                <div class="bg-indigo-500 h-32">Box20</div>
+                <div class="bg-indigo-500 h-32">Box21</div>
+                <div class="bg-indigo-500 h-32">Box22</div>
+                <div class="bg-indigo-500 h-32">Box23</div>
+                <div class="bg-indigo-500 h-32">Box24</div>
+
+            </div>
+        </section>
+    </main>
+    <hr>
+    <h1>Flexbox Layout</h1>
+    <div class="container">
+        <div class="box">Box-1</div>
+        <div class="box">Box-2</div>
+        <div class="box">Box-3</div>
+
+    </div>
+</body>
+</html>
